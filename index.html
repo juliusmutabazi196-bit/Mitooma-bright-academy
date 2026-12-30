@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mitooma Bright Academy - Admission</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#eef6ff;color:#111}header{background:linear-gradient(135deg,#1d4ed8,#16a34a);color:white;padding:36px 18px;text-align:center}h1{margin:0;font-size:32px}section{padding:18px}.card{background:white;border-radius:16px;padding:18px;margin:12px 0;box-shadow:0 2px 10px #0002}label{font-weight:bold;display:block;margin-top:14px}input,select,textarea{width:100%;padding:14px;margin-top:6px;border:1px solid #ccc;border-radius:10px;font-size:16px}button{width:100%;background:#22c55e;color:white;border:0;padding:16px;border-radius:12px;font-size:18px;font-weight:bold;margin-top:20px}.price{color:#16a34a;font-weight:bold}
+</style></head><body>
+<header><h1>MITOOMA BRIGHT ACADEMY</h1><p>Primary School, Mitooma</p><p><b>Admissions Open 2027</b></p></header>
+<section>
+<div class="card"><h2>Why Parents Choose Us</h2>
+<p>Good PLE results<br>Good teachers<br>Day and Boarding<br>Safe and disciplined</p>
+<p class="price">Fees: Ask on WhatsApp</p></div>
+
+<div class="card"><h2>Online Admission Form</h2>
+<p>Fill this form, tap green button. School receives it on WhatsApp.</p>
+
+<label>Parent Name</label><input id="parent" placeholder="Example: Mary Namono">
+<label>Parent Phone / WhatsApp</label><input id="phone" placeholder="07........">
+<label>Child Name</label><input id="child" placeholder="Child full name">
+<label>Child Age</label><input id="age" type="number" placeholder="Example: 9">
+<label>Class Wanted</label>
+<select id="cls"><option>P.1</option><option>P.2</option><option>P.3</option><option>P.4</option><option>P.5</option><option>P.6</option><option>P.7</option></select>
+<label>Day or Boarding?</label>
+<select id="type"><option>Day</option><option>Boarding</option></select>
+<label>Previous School</label><input id="prev" placeholder="School child was in">
+<label>Message to School</label><textarea id="msg" placeholder="Any question?"></textarea>
+
+<button onclick="send()">Send Admission on WhatsApp</button>
+</div>
+</section>
+<script>
+function send(){
+let text="Hello Mitooma Bright Academy, I want admission.%0A"+
+"Parent: "+parent.value+"%0A"+
+"Phone: "+phone.value+"%0A"+
+"Child: "+child.value+"%0A"+
+"Age: "+age.value+"%0A"+
+"Class: "+cls.value+"%0A"+
+"Day/Boarding: "+type.value+"%0A"+
+"Previous School: "+prev.value+"%0A"+
+"Message: "+msg.value;
+window.open("https://wa.me/256794685901?text="+text);
+}
+</script></body></html>
